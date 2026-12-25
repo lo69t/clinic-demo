@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دخول أو حساب جديد — عيادة النور</title>
+<meta name="theme-color" content="#0B4A3F">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-theme="clinic">
+<header class="site-header" id="app-header"></header>
+
+<main class="wrap" style="max-width:520px">
+  <div class="demo-note">دي نسخة تجريبية: الحساب والحجوزات بتتخزن في المتصفح على جهازك، مفيش سيرفر ولا دفع حقيقي.</div>
+
+  <div class="card">
+    <div class="tabs">
+      <button type="button" data-tab="login" class="active">دخول</button>
+      <button type="button" data-tab="signup">حساب جديد</button>
+    </div>
+
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="login-email">الإيميل</label>
+        <input id="login-email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required>
+      </div>
+      <div class="field">
+        <label for="login-password">الباسورد</label>
+        <input id="login-password" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="error" id="login-error"></div>
+      <button class="btn block" type="submit">دخول</button>
+    </form>
+
+    <form id="signup-form" style="display:none" novalidate>
+      <div class="field">
+        <label for="signup-name">الاسم</label>
+        <input id="signup-name" autocomplete="name" placeholder="اسمك بالكامل" required>
+      </div>
+      <div class="field">
+        <label for="signup-email">الإيميل</label>
+        <input id="signup-email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required>
+      </div>
+      <div class="field">
+        <label for="signup-phone">الموبايل</label>
+        <input id="signup-phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+      </div>
+      <div class="field">
+        <label for="signup-password">الباسورد</label>
+        <input id="signup-password" type="password" autocomplete="new-password" placeholder="6 حروف على الأقل" required>
+      </div>
+      <div class="error" id="signup-error"></div>
+      <button class="btn block" type="submit">اعمل حساب</button>
+      <p class="hint">الحساب ده محلي على المتصفح. مفيش سيرفر ولا تحقق من الإيميل.</p>
+    </form>
+  </div>
+</main>
+
+<footer id="app-footer"></footer>
+<div id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
